@@ -37,11 +37,6 @@ Fonts: Cascadia Code + Cascadia Mono, bundled in assets/fonts (SIL OFL). No CDN 
 ## Shortcuts
 `d` light/dark - backtick opens the shell - `?` shows which file each section comes from - `esc` closes.
 
-## Demo-only easter eggs
-Section B of `assets/js/shell.js` (marked DEMO ONLY). Delete that block for the real site.
-In the demo: `stranger things`, `warp`, `bigbang`, `make coffee`, `sudo rm -rf /`, `11`, `creature`, and the Konami code. `secrets` counts, `hint` nudges.
 
-## Before publishing
-- Replace every placeholder (search content files for "Your", "Topic", "One or two").
-- Remove the DEMO ONLY block if you want a clean shell.
-- Check on a phone.
+
+
